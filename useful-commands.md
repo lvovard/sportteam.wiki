@@ -34,7 +34,7 @@ push directly to master without gerrit review
 
 
 launch gerrit review
-
+-   git push gerrit HEAD:refs/for/master
 `   git push origin HEAD:refs/for/master`
 
 
